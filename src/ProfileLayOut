@@ -1,0 +1,51 @@
+import { NavLink, Outlet } from "react-router-dom";
+
+export default function ProfileLayout() {
+  return (
+    <div className="min-h-screen bg-gray-900 text-white flex px-8 py-24 gap-8">
+
+      {/* SIDEBAR */}
+      <div className="w-64 border-r border-gray-800 p-6">
+        <h2 className="text-xl font-bold mb-8">Profile Settings</h2>
+
+        <ul className="space-y-4 text-gray-400">
+
+          <NavLink to="" className="block hover:text-white">
+            Profile
+          </NavLink>
+
+          <NavLink to="edit" className="block hover:text-white">
+            Edit Profile
+          </NavLink>
+
+          <NavLink to="history" className="block hover:text-white">
+            Session History
+          </NavLink>
+
+          <NavLink to="upcoming" className="block hover:text-white">
+            Upcoming Sessions
+          </NavLink>
+
+          <NavLink to="chats" className="block hover:text-white">
+            Chats
+          </NavLink>
+
+          <NavLink to="security" className="block hover:text-white">
+            Password & Security
+          </NavLink>
+
+          <NavLink to="wallet" className="block hover:text-white">
+            Wallet
+          </NavLink>
+
+        </ul>
+      </div>
+
+      {/* CONTENT AREA */}
+      <div className="flex-1">
+        <Outlet />
+      </div>
+
+    </div>
+  );
+}

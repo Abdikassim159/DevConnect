@@ -1,0 +1,16 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "author": "Abdiweli Kassim",
+      "time": "2 hours ago",
+      "content": "Hello DevConnect! Just sharing my first post here 🚀"
+    },
+    {
+      "id": 2,
+      "author": "Fatuma Ali",
+      "time": "1 hour ago",
+      "content": "React + Tailwind is amazing for building UIs! 😎"
+    }
+  ]
+}
